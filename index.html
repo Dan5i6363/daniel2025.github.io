@@ -2,27 +2,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daniel A - Mechatronics Engineer</title>
+  <title>Daniel A - Legendary Portfolio</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
       font-family: 'Segoe UI', sans-serif;
-      background: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+      background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
       color: #fff;
       line-height: 1.6;
     }
     header {
       text-align: center;
       padding: 4rem 1rem 2rem;
-      background-color: rgba(0,0,0,0.5);
+      background-color: rgba(0,0,0,0.7);
     }
     header h1 {
-      font-size: 2.8rem;
-      color: #00bcd4;
+      font-size: 3rem;
+      color: #00e6e6;
+      animation: glow 2s ease-in-out infinite alternate;
     }
     header p {
       font-size: 1.2rem;
       color: #ccc;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #00e6e6; }
+      to { text-shadow: 0 0 20px #00e6e6, 0 0 30px #00ffff; }
     }
     section {
       max-width: 900px;
@@ -43,18 +48,44 @@
       color: #00bcd4;
       text-decoration: none;
     }
+    a:hover {
+      text-decoration: underline;
+    }
     footer {
       text-align: center;
       padding: 1rem;
       font-size: 0.9rem;
+      background: #111;
       color: #bbb;
+    }
+    .profile-pic {
+      display: block;
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin: 0 auto 20px;
+      border: 3px solid #00ffff;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #00bcd4;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #0097a7;
     }
   </style>
 </head>
 <body>
   <header>
+    <img src="https://i.postimg.cc/FRYwtdKG/avatar.png" alt="Daniel A" class="profile-pic">
     <h1>Daniel A</h1>
-    <p>Mechatronics Engineer</p>
+    <p>Mechatronics Engineer | Creator | Dreamer</p>
     <p>
       📧 <a href="mailto:daniela.mct2023@citchennai.net">daniela.mct2023@citchennai.net</a> | 
       📱 91 9360801687 | 
@@ -63,40 +94,31 @@
     </p>
   </header>  <section>
     <h2>About Me</h2>
-    <p>Motivated Mechatronics Engineering student with internship experience in robotics and aerospace. Skilled in Python, PLC, CAD, and automation systems.</p>
+    <p>I am a driven Mechatronics Engineering student with a passion for robotics, automation, and innovation. I love turning bold ideas into reality using code and design.</p>
+    <a class="btn" href="https://daniel2025.github.io/resume.pdf" target="_blank">Download Resume</a>
   </section>  <section>
     <h2>Education</h2>
     <p><strong>Bachelor of Mechatronics Engineering</strong> – Chennai Institute of Technology (2023–2027)</p>
   </section>  <section>
     <h2>Experience</h2>
-    <p><strong>Intern - Robonetics Automation Solutions LLP (2024)</strong></p>
     <ul>
-      <li>Designed burglar alarm using photosensors and logic circuits</li>
-      <li>Built EX-OR gate with relays for industrial automation</li>
-      <li>Modeled mechanical components in SolidWorks</li>
-      <li>Trained in JAKA cobot operation and Modbus protocols</li>
-    </ul>
-    <p><strong>Intern - KUNAerospace Pvt Ltd (2025)</strong></p>
-    <ul>
-      <li>Worked on aerospace component design using CAD tools</li>
-      <li>Assisted in quality checks and learned AS9100D standards</li>
-      <li>Observed CNC machining and composite fabrication</li>
-      <li>Collaborated with engineers and supervisors</li>
+      <li><strong>Robonetics Automation Solutions LLP (2024):</strong> Built EX-OR gate using relays, designed burglar alarms, worked with JAKA cobot</li>
+      <li><strong>KUNAerospace Pvt Ltd (2025):</strong> Assisted in CAD aerospace component design, CNC machining, and QA</li>
     </ul>
   </section>  <section>
     <h2>Projects</h2>
     <ul>
-      <li><strong>Smart Sorting Conveyor:</strong> Arduino-controlled color sorting system</li>
-      <li><strong>Solar Panel Cleaning Robot:</strong> Raspberry Pi robot with waterless cleaning system</li>
-      <li><strong>Smart Garbage Robot:</strong> Arduino bot using ultrasonic sensors and servo arm</li>
+      <li><strong>Smart Sorting Conveyor:</strong> Arduino-controlled conveyor sorting by color</li>
+      <li><strong>Solar Panel Cleaning Robot:</strong> Waterless system using ultrasonic and Raspberry Pi</li>
+      <li><strong>Smart Garbage Robot:</strong> Waste collection with Arduino + servo arm</li>
     </ul>
   </section>  <section>
     <h2>Skills</h2>
     <ul>
-      <li><strong>Programming:</strong> Python, C, Java, PLC, Matlab, Embedded C</li>
-      <li><strong>Robotics:</strong> JAKA, ROS, Control Systems, OpenCV</li>
+      <li><strong>Languages:</strong> Python, C, Java, Embedded C</li>
+      <li><strong>Automation:</strong> PLC, ROS, Control Systems, Modbus</li>
       <li><strong>CAD:</strong> SolidWorks, Creo, AutoCAD</li>
-      <li><strong>Electrical:</strong> PCB Design, Embedded Systems</li>
+      <li><strong>Electronics:</strong> PCB Design, Embedded Systems</li>
     </ul>
   </section>  <section>
     <h2>Certificates</h2>
@@ -108,7 +130,7 @@
     <h2>Languages</h2>
     <p>Tamil (Native), Hindi (Conversational), English (Fluent)</p>
   </section>  <footer>
-    &copy; 2025 Daniel A. All rights reserved.
+    &copy; 2025 Daniel A. Legendary Portfolio. All rights reserved.
   </footer>
 </body>
-</html
+</html>
